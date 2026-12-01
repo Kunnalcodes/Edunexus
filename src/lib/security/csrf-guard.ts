@@ -33,9 +33,13 @@ export function validateCsrfOrigin(request: NextRequest): { isValid: boolean; re
   const isTrusted =
     targetOrigin === expectedOrigin ||
     targetOrigin === request.nextUrl.origin ||
-    targetOrigin.endsWith('.threadsecurity.in') ||
+    targetOrigin.endsWith('.kunnalcodes.com') ||
+    targetOrigin === 'https://kunnalcodes.com' ||
     targetOrigin.endsWith('.onrender.com') ||
-    targetOrigin === 'https://threadsecurity.in';
+    targetOrigin.endsWith('.threadsecurity.in') ||
+    targetOrigin === 'https://threadsecurity.in' ||
+    targetOrigin.includes('localhost') ||
+    targetOrigin.includes('127.0.0.1');
 
   if (!isTrusted) {
     return { isValid: false, reason: `Origin mismatch: expected ${expectedOrigin}, got ${targetOrigin}` };

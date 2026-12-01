@@ -112,7 +112,7 @@ export async function middleware(request: NextRequest) {
     style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
     img-src 'self' blob: data: https://res.cloudinary.com https://images.unsplash.com https://lh3.googleusercontent.com;
     font-src 'self' https://fonts.gstatic.com;
-    connect-src 'self' https://*.onrender.com https://api.cloudinary.com https://api.resend.com https://oauth2.googleapis.com https://www.googleapis.com;
+    connect-src 'self' https://*.kunnalcodes.com https://kunnalcodes.com https://*.onrender.com https://api.cloudinary.com https://api.resend.com https://oauth2.googleapis.com https://www.googleapis.com http://localhost:*;
     frame-src 'self' https://widget.cloudinary.com;
     object-src 'none';
     base-uri 'self';
@@ -145,15 +145,41 @@ export async function middleware(request: NextRequest) {
       !origin ||
       origin === request.nextUrl.origin ||
       origin === allowedOrigin ||
-      origin.endsWith('.threadsecurity.in') ||
+      origin.endsWith('.kunnalcodes.com') ||
+      origin === 'https://kunnalcodes.com' ||
       origin.endsWith('.onrender.com') ||
-      origin === 'https://threadsecurity.in';
+      origin.endsWith('.threadsecurity.in') ||
+      origin === 'https://threadsecurity.in' ||
+      origin.includes('localhost') ||
+      origin.includes('127.0.0.1');
 
     if (!isTrustedOrigin) {
       return new NextResponse(
         JSON.stringify({ success: false, error: { code: 'CORS_VIOLATION', message: 'Forbidden origin' } }),
         { status: 403, headers: { 'Content-Type': 'application/json' } }
       );
+    }
+
+    // Handle OPTIONS Preflight Request
+    if (request.method === 'OPTIONS') {
+      return new NextResponse(null, {
+        status: 204,
+        headers: {
+          'Access-Control-Allow-Origin': origin || '*',
+          'Access-Control-Allow-Credentials': 'true',
+          'Access-Control-Allow-Methods': 'GET, POST, PUT, DELETE, PATCH, OPTIONS',
+          'Access-Control-Allow-Headers': 'Content-Type, Authorization, X-Requested-With, Cookie, Accept',
+          'Access-Control-Max-Age': '86400',
+        },
+      });
+    }
+
+    // Attach CORS headers to response for cross-origin requests
+    if (origin) {
+      response.headers.set('Access-Control-Allow-Origin', origin);
+      response.headers.set('Access-Control-Allow-Credentials', 'true');
+      response.headers.set('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, PATCH, OPTIONS');
+      response.headers.set('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Requested-With, Cookie, Accept');
     }
   }
 

@@ -26,7 +26,7 @@ export interface SearchPerformanceData {
 export async function fetchSearchConsolePerformance(
   days: number = 28
 ): Promise<SearchPerformanceData> {
-  let siteUrl = process.env.GCP_SEARCH_CONSOLE_SITE_URL || 'sc-domain:threadsecurity.in';
+  let siteUrl = process.env.GCP_SEARCH_CONSOLE_SITE_URL || 'sc-domain:kunnalcodes.com';
   const auth = getGcpAuthClient();
 
   const endDateObj = new Date();
