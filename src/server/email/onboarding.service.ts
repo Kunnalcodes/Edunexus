@@ -30,16 +30,13 @@ export async function sendStudentOnboardingEmail({
   batchCode,
   courseTitle,
   mentorName,
-  loginUrl = 'https://www.threadsecurity.in/login',
+  loginUrl = process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/login` : 'https://edunexus.kunnalcodes.com/login',
 }: SendStudentOnboardingInput): Promise<SendOnboardingResult> {
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
-    process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
-      ? process.env.RESEND_FROM_EMAIL
-      : verifiedSender;
+    process.env.RESEND_FROM_EMAIL || 'Edu Nexus Education <onboarding@resend.dev>';
 
   const htmlContent = `
     <!DOCTYPE html>
@@ -324,16 +321,13 @@ export async function sendFacultyOnboardingEmail({
   batches = [],
   courses = [],
   schedule,
-  loginUrl = process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/login` : 'https://www.threadsecurity.in/login',
+  loginUrl = process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/login` : 'https://edunexus.kunnalcodes.com/login',
 }: SendFacultyOnboardingInput): Promise<SendOnboardingResult> {
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
-    process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
-      ? process.env.RESEND_FROM_EMAIL
-      : verifiedSender;
+    process.env.RESEND_FROM_EMAIL || 'Edu Nexus Education <onboarding@resend.dev>';
 
   const htmlContent = `
     <!DOCTYPE html>
@@ -608,16 +602,13 @@ export async function sendStaffOrAdminOnboardingEmail({
   secretKey,
   passkey,
   department,
-  loginUrl = process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/login` : 'https://www.threadsecurity.in/login',
+  loginUrl = process.env.NEXT_PUBLIC_APP_URL ? `${process.env.NEXT_PUBLIC_APP_URL}/login` : 'https://edunexus.kunnalcodes.com/login',
 }: SendStaffOrAdminOnboardingInput): Promise<SendOnboardingResult> {
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
-    process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
-      ? process.env.RESEND_FROM_EMAIL
-      : verifiedSender;
+    process.env.RESEND_FROM_EMAIL || 'Edu Nexus Education <onboarding@resend.dev>';
 
   const roleTitle =
     role === 'SECURITY_ADMIN'

@@ -31,12 +31,8 @@ export async function sendOtpEmail({
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  // Use verified domain sender (threadsecurity.in is verified in Resend)
-  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
-    process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
-      ? process.env.RESEND_FROM_EMAIL
-      : verifiedSender;
+    process.env.RESEND_FROM_EMAIL || 'Edu Nexus Education <onboarding@resend.dev>';
 
   // Premium, Minimal White & Green HTML Email Template
   const htmlContent = `
@@ -215,7 +211,7 @@ export async function sendOtpEmail({
             <div class="footer">
               <span class="footer-brand">Edu Nexus Education</span><br>
               Cybersecurity Academy • Official Identity Services<br>
-              <a href="https://www.threadsecurity.in" target="_blank">www.threadsecurity.in</a>
+              <a href="${process.env.NEXT_PUBLIC_APP_URL || 'https://edunexus.kunnalcodes.com'}" target="_blank">edunexus.kunnalcodes.com</a>
             </div>
           </div>
         </div>

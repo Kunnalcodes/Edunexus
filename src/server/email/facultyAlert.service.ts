@@ -25,7 +25,7 @@ export async function sendFacultyLeadAlert(lead: LeadAlertData): Promise<{ succe
         <meta charset="utf-8">
         <style>
           body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #090204; color: #f1f5f9; margin: 0; padding: 20px; }
-          .container { max-width: 600px; margin: 0 auto; background: #0f070a; border-radius: 16px; border: 1px solid #dc2626; padding: 32px; shadow: 0 4px 30px rgba(220, 38, 38, 0.2); }
+          .container { max-width: 600px; margin: 0 auto; background: #0f070a; border-radius: 16px; border: 1px solid #dc2626; padding: 32px; box-shadow: 0 4px 30px rgba(220, 38, 38, 0.2); }
           .header { border-bottom: 1px solid #331018; padding-bottom: 16px; text-align: center; }
           .badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-top: 10px; }
           .badge-high { background: rgba(16, 185, 129, 0.2); color: #10b981; border: 1px solid #10b981; }
@@ -42,7 +42,7 @@ export async function sendFacultyLeadAlert(lead: LeadAlertData): Promise<{ succe
         <div class="container">
           <div class="header">
             <h2 style="color: #ffffff; margin: 0;">🚨 New Inbound Student Lead Captured</h2>
-            <div className="badge ${isHighIntent ? 'badge-high' : 'badge-med'}">
+            <div class="badge ${isHighIntent ? 'badge-high' : 'badge-med'}">
               Vertex AI Intent Score: ${lead.aiScore}/100 (${lead.intentCategory})
             </div>
           </div>
@@ -78,7 +78,7 @@ export async function sendFacultyLeadAlert(lead: LeadAlertData): Promise<{ succe
           </div>
 
           <div className="cta">
-            <a href="mailto:${lead.email}?subject=Thread%20Security%20Education%20-%20Course%20Curriculum%20Consultation" class="btn">
+            <a href="mailto:${lead.email}?subject=Edu%20Nexus%20Education%20-%20Course%20Curriculum%20Consultation" class="btn">
               Contact Student Directly
             </a>
           </div>
