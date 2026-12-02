@@ -11,7 +11,7 @@ export function getSiteUrl(): string {
   let url =
     process.env.NEXT_PUBLIC_APP_URL ||
     process.env.NEXTAUTH_URL ||
-    'https://edunexus.io';
+    'https://edunexus.kunnalcodes.com';
 
   // Strip Google Search Console resource identifier prefix if present
   if (url.startsWith('sc-domain:')) {
@@ -34,6 +34,6 @@ export function getSiteMetadataBase(): URL {
   try {
     return new URL(getSiteUrl());
   } catch {
-    return new URL('https://edunexus.io');
+    return new URL('https://edunexus.kunnalcodes.com');
   }
 }

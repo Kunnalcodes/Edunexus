@@ -6,7 +6,7 @@ export function generateCourseJsonLd(course: {
   durationHours: number;
   level: string;
 }) {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://threadsec.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://edunexus.kunnalcodes.com';
 
   return {
     '@context': 'https://schema.org',
@@ -36,7 +36,7 @@ export function generateWorkshopJsonLd(workshop: {
   instructorName: string;
   category: string;
 }) {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://threadsec.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://edunexus.kunnalcodes.com';
 
   return {
     '@context': 'https://schema.org',
@@ -59,24 +59,23 @@ export function generateWorkshopJsonLd(workshop: {
 }
 
 export function generateOrganizationJsonLd() {
-  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://threadsec.com';
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'https://edunexus.kunnalcodes.com';
 
   return {
     '@context': 'https://schema.org',
     '@type': 'EducationalOrganization',
     name: 'Edu Nexus Education',
     url: baseUrl,
-    logo: `${baseUrl}/images/tse-logo.png`,
+    logo: `${baseUrl}/edunexus-logo.png`,
     sameAs: [
-      'https://linkedin.com/company/threadsec',
-      'https://github.com/threadsec',
-      'https://twitter.com/threadsec',
+      'https://github.com/Kunnalcodes/Edunexus',
+      'https://linkedin.com',
     ],
     contactPoint: {
       '@type': 'ContactPoint',
       telephone: '+91-7347398956',
       contactType: 'admissions',
-      email: 'edunexus@kunnalcodes.in',
+      email: 'code.kunal19@gmail.com',
       areaServed: 'IN',
       availableLanguage: ['English', 'Hindi', 'Punjabi'],
     },

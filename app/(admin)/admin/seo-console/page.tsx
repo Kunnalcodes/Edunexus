@@ -46,12 +46,12 @@ interface MetadataVariant {
 }
 
 const PRESET_PAGES = [
-  { url: 'https://www.threadsecurity.in/courses/cyber-threat-defense', topic: 'Cyber Threat Defense Certification', keywords: 'cyber threat defense, threat analyst certification, offensive defense course' },
-  { url: 'https://www.threadsecurity.in/courses/soc-analyst-mastery', topic: 'SOC Analyst 2.0 Mastery Masterclass', keywords: 'soc analyst course, blue team certification, siem incident response' },
-  { url: 'https://www.threadsecurity.in/courses/red-team-ops', topic: 'Red Team Offensive Operations Lab', keywords: 'red team course, ethical hacking certification, penetration testing labs' },
-  { url: 'https://www.threadsecurity.in/blog/reverse-engineering-malware-ghidra', topic: 'Reverse Engineering Malware with Ghidra', keywords: 'malware analysis tutorial, ghidra reverse engineering, disassemble malware' },
-  { url: 'https://www.threadsecurity.in/', topic: 'Edu Nexus Education Homepage', keywords: 'cybersecurity education, ethical hacking certification india, practical cyber labs' },
-  { url: 'https://www.threadsecurity.in/workshops', topic: 'Hands-on Cybersecurity Workshops', keywords: 'cybersecurity workshops, free ethical hacking bootcamps, live threat hunting' },
+  { url: 'https://edunexus.kunnalcodes.com/courses/cyber-security-course', topic: 'Professional Cyber Security Course & Industrial Training', keywords: 'cyber security course, ethical hacking training, vapt soc certification' },
+  { url: 'https://edunexus.kunnalcodes.com/courses/soc-blue-team-operations', topic: 'SOC Operations & Threat Hunting (Blue Team)', keywords: 'soc analyst course, blue team certification, siem incident response' },
+  { url: 'https://edunexus.kunnalcodes.com/courses/web-application-security-vapt', topic: 'Web Application Security & VAPT Masterclass', keywords: 'web security course, owasp top 10, burp suite vapt labs' },
+  { url: 'https://edunexus.kunnalcodes.com/courses/llm-security-prompt-injection-defense', topic: 'LLM Security & Prompt Injection Defense', keywords: 'ai security course, llm red teaming, prompt injection defense' },
+  { url: 'https://edunexus.kunnalcodes.com/', topic: 'EduNexus — Enterprise Cybersecurity & AI Learning Platform', keywords: 'edunexus lms, cybersecurity education, ai security training india' },
+  { url: 'https://edunexus.kunnalcodes.com/workshops', topic: 'Hands-on Cybersecurity Workshops & Bootcamps', keywords: 'cybersecurity workshops, 45 days summer training, 6 month industrial internship' },
 ];
 
 export default function AdminSeoConsolePage() {
@@ -78,9 +78,9 @@ export default function AdminSeoConsolePage() {
   const [auditData, setAuditData] = useState<any>(null);
 
   // AI Meta Title & Description Engine state
-  const [targetUrl, setTargetUrl] = useState('https://www.threadsecurity.in/courses/cyber-threat-defense');
-  const [targetTopic, setTargetTopic] = useState('Cyber Threat Defense Certification');
-  const [targetKeywords, setTargetKeywords] = useState('cyber threat defense, certified threat analyst, soc training, red team labs');
+  const [targetUrl, setTargetUrl] = useState('https://edunexus.kunnalcodes.com/courses/cyber-security-course');
+  const [targetTopic, setTargetTopic] = useState('Professional Cyber Security Course & Industrial Training');
+  const [targetKeywords, setTargetKeywords] = useState('cyber security course, ethical hacking training, soc operations, vapt labs');
   const [pageType, setPageType] = useState<'COURSE' | 'BLOG' | 'LANDING' | 'WORKSHOP'>('COURSE');
   const [aiLoading, setAiLoading] = useState(false);
   const [metadataResult, setMetadataResult] = useState<any>(null);
@@ -353,7 +353,7 @@ export default function AdminSeoConsolePage() {
               <span className="font-bold text-violet-950 block">How to connect Live Google Search Console in 2 Minutes:</span>
               <ol className="list-decimal list-inside space-y-1 text-slate-600">
                 <li>Open <strong>Google Cloud Console</strong> &gt; IAM &amp; Admin &gt; Service Accounts.</li>
-                <li>Find your service account (<code className="font-mono text-violet-800">threadsec-indexing@...</code>).</li>
+                <li>Find your service account (<code className="font-mono text-violet-800">edunexus-indexing@...</code>).</li>
                 <li>Click <strong>Keys</strong> &gt; <strong>Add Key</strong> &gt; <strong>Create new key (JSON)</strong>.</li>
                 <li>Copy the <code className="font-mono text-violet-800">&quot;private_key&quot;</code> value and add to <code className="font-mono text-violet-800">.env</code>:
                   <div className="font-mono text-[11px] bg-white p-2 rounded border border-violet-200 mt-1 select-all text-violet-900">
@@ -506,7 +506,7 @@ export default function AdminSeoConsolePage() {
                     type="url"
                     value={targetUrl}
                     onChange={(e) => setTargetUrl(e.target.value)}
-                    placeholder="https://www.threadsecurity.in/courses/cyber-threat-defense"
+                    placeholder="https://edunexus.kunnalcodes.com/courses/cyber-security-course"
                     className="w-full rounded-xl bg-violet-50/50 border border-violet-200 px-3.5 py-2 text-xs font-mono text-slate-800 placeholder-slate-400 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-200"
                   />
                 </div>
@@ -866,7 +866,7 @@ export default function AdminSeoConsolePage() {
                     <input
                       type="url"
                       required
-                      placeholder="https://www.threadsecurity.in/courses/cyber-threat-defense"
+                      placeholder="https://edunexus.kunnalcodes.com/courses/cyber-security-course"
                       value={indexUrl}
                       onChange={(e) => setIndexUrl(e.target.value)}
                       className="w-full rounded-xl bg-violet-50/50 border border-violet-200 px-3.5 py-2 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:border-violet-500 focus:ring-2 focus:ring-violet-200"

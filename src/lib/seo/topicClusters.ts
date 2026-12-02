@@ -11,7 +11,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
   {
     id: 'soc-operations',
     pillarTitle: 'SOC Analyst & Cyber Threat Defense',
-    pillarSlug: '/courses/cyber-threat-defense',
+    pillarSlug: '/courses/soc-blue-team-operations',
     category: 'Blue Team Operations',
     focusKeywords: ['SOC Analyst Training', 'SIEM Log Analysis', 'Threat Hunting', 'Incident Response'],
     subTopics: [
@@ -23,7 +23,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
   {
     id: 'red-team-ops',
     pillarTitle: 'Red Team Offensive Operations & VAPT',
-    pillarSlug: '/courses/red-team-ops',
+    pillarSlug: '/courses/active-directory-exploitation',
     category: 'Ethical Hacking & Red Teaming',
     focusKeywords: ['Red Team Certification', 'VAPT Masterclass', 'Active Directory Exploitation', 'Metasploit Pro'],
     subTopics: [

@@ -28,7 +28,7 @@ interface MetadataVariant {
 export async function POST(req: Request) {
   try {
     const body: GenerateMetadataRequest = await req.json();
-    const url = body.url || 'https://www.threadsecurity.in';
+    const url = body.url || 'https://edunexus.kunnalcodes.com';
     const topic = body.topic || 'Cybersecurity & Offensive Security Education';
     const keywords = body.keywords || 'cyber threat defense, ethical hacking course, soc training';
     const pageType = body.pageType || 'COURSE';
