@@ -26,7 +26,7 @@ export interface SearchPerformanceData {
 export async function fetchSearchConsolePerformance(
   days: number = 28
 ): Promise<SearchPerformanceData> {
-  let siteUrl = process.env.GCP_SEARCH_CONSOLE_SITE_URL || 'sc-domain:kunnalcodes.com';
+  let siteUrl = process.env.GCP_SEARCH_CONSOLE_SITE_URL || 'https://edunexus.kunnalcodes.com';
   const auth = getGcpAuthClient();
 
   const endDateObj = new Date();
@@ -125,9 +125,12 @@ export async function fetchSearchConsolePerformance(
 }
 
 function getMockSearchPerformance(siteUrl: string, startDate: string, endDate: string): SearchPerformanceData {
-  const cleanWebUrl = siteUrl.startsWith('sc-domain:')
-    ? `https://${siteUrl.replace(/^sc-domain:/, '')}`
-    : siteUrl.replace(/\/$/, '');
+  const cleanWebUrl = (
+    process.env.NEXT_PUBLIC_APP_URL ||
+    (siteUrl.startsWith('sc-domain:')
+      ? `https://${siteUrl.replace(/^sc-domain:/, '').replace(/^kunnalcodes\.com$/, 'edunexus.kunnalcodes.com')}`
+      : siteUrl)
+  ).replace(/\/+$/, '');
 
   return {
     siteUrl,
