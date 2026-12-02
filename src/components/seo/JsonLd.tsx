@@ -43,7 +43,7 @@ export function OrganizationJsonLd() {
       '@type': 'ContactPoint',
       telephone: '+91-7347398956',
       contactType: 'admissions',
-      email: 'edu@threadsecurity.in',
+      email: 'edunexus@kunnalcodes.in',
       areaServed: 'IN',
       availableLanguage: ['English', 'Hindi', 'Punjabi'],
     },

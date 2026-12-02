@@ -20,7 +20,7 @@ export interface SendOnboardingResult {
 
 /**
  * Sends a welcome onboarding email with login URL, NEXUS-ID, temporary credentials,
- * and academic batch details using verified domain sender (edu@threadsecurity.in).
+ * and academic batch details using verified domain sender (edunexus@kunnalcodes.in).
  */
 export async function sendStudentOnboardingEmail({
   toEmail,
@@ -35,7 +35,7 @@ export async function sendStudentOnboardingEmail({
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edu@threadsecurity.in>';
+  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
     process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
       ? process.env.RESEND_FROM_EMAIL
@@ -329,7 +329,7 @@ export async function sendFacultyOnboardingEmail({
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edu@threadsecurity.in>';
+  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
     process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
       ? process.env.RESEND_FROM_EMAIL
@@ -613,7 +613,7 @@ export async function sendStaffOrAdminOnboardingEmail({
   const cleanTarget = toEmail.trim().toLowerCase();
   const apiKey = process.env.RESEND_API_KEY;
 
-  const verifiedSender = 'Edu Nexus Education <edu@threadsecurity.in>';
+  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
     process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
       ? process.env.RESEND_FROM_EMAIL

@@ -32,7 +32,7 @@ export async function sendOtpEmail({
   const apiKey = process.env.RESEND_API_KEY;
 
   // Use verified domain sender (threadsecurity.in is verified in Resend)
-  const verifiedSender = 'Edu Nexus Education <edu@threadsecurity.in>';
+  const verifiedSender = 'Edu Nexus Education <edunexus@kunnalcodes.in>';
   const fromEmail =
     process.env.RESEND_FROM_EMAIL && !process.env.RESEND_FROM_EMAIL.includes('onboarding@resend.dev')
       ? process.env.RESEND_FROM_EMAIL

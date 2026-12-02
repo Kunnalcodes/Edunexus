@@ -123,7 +123,7 @@ describe('Full Authentication & Authorization Verification Suite', () => {
     process.env.SECURITY_ADMIN_PASSKEY = 'ThreadSec@789789789';
     process.env.MENTOR_SECRET_KEY = 'TSE-MENTOR-78987';
     process.env.MENTOR_PASSKEY = 'MentorThreadSec@525';
-    process.env.FACULTY_NOTIFY_EMAIL = 'edu@threadsecurity.in';
+    process.env.FACULTY_NOTIFY_EMAIL = 'edunexus@kunnalcodes.in';
   });
 
   afterAll(() => {

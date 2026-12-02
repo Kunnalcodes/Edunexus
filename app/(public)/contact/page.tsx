@@ -113,8 +113,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <span className="text-xs font-mono text-gray-500 block uppercase font-bold">Official Admissions Email</span>
-                      <a href="mailto:edu@threadsecurity.in" className="text-base font-bold text-black hover:text-[#7E3BED] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7E3BED] rounded font-mono">
-                        edu@threadsecurity.in
+                      <a href="mailto:edunexus@kunnalcodes.in" className="text-base font-bold text-black hover:text-[#7E3BED] transition-colors focus:outline-none focus:ring-2 focus:ring-[#7E3BED] rounded font-mono">
+                        edunexus@kunnalcodes.in
                       </a>
                     </div>
                   </div>
@@ -126,7 +126,7 @@ export default function ContactPage() {
                     <div>
                       <span className="text-xs font-mono text-gray-500 block uppercase font-bold">Education Campus Location</span>
                       <span className="text-sm font-semibold text-black block leading-snug">
-                        3rd Floor, Vasal Mall, Opposite Hotel President, Police Line, Jalandhar, Punjab 144001
+                        Punjab , India
                       </span>
                     </div>
                   </div>

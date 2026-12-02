@@ -11,7 +11,7 @@ export function ContactFormClient() {
   const [email, setEmail] = useState('');
   const [program, setProgram] = useState('cybersecurity');
   const [message, setMessage] = useState('');
-  
+
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -39,7 +39,7 @@ export function ContactFormClient() {
       await new Promise((resolve) => setTimeout(resolve, 800));
       setSubmitted(true);
     } catch (err: any) {
-      setErrorMessage('Failed to submit counseling request. Please try calling directly or email edu@threadsecurity.in.');
+      setErrorMessage('Failed to submit counseling request. Please try calling directly or email edunexus@kunnalcodes.in.');
     } finally {
       setSubmitting(false);
     }

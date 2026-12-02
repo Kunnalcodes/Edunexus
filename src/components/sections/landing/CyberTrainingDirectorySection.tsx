@@ -264,8 +264,8 @@ export function CyberTrainingDirectorySection() {
                   key={cat.id}
                   onClick={() => setActiveTab(cat.id)}
                   className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-medium transition-all cursor-pointer ${isActive
-                      ? 'bg-emerald-500 text-black font-bold shadow-md shadow-emerald-500/20'
-                      : 'bg-slate-900/80 text-slate-300 hover:text-white hover:bg-slate-800 border border-slate-800'
+                    ? 'bg-emerald-500 text-black font-bold shadow-md shadow-emerald-500/20'
+                    : 'bg-slate-900/80 text-slate-300 hover:text-white hover:bg-slate-800 border border-slate-800'
                     }`}
                 >
                   <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -342,7 +342,7 @@ export function CyberTrainingDirectorySection() {
             <MapPin className="w-5 h-5 text-purple-400 shrink-0 mt-0.5" />
             <div>
               <span className="text-white font-bold block mb-0.5">Jalandhar Campus &amp; Online India</span>
-              <span>3rd Floor, Vasal Mall, Opposite Hotel President, Police Line, Jalandhar, Punjab 144001. Live interactive batches nationwide.</span>
+              <span>Punjab , India . Live interactive batches nationwide.</span>
             </div>
           </div>
         </div>

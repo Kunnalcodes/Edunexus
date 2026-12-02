@@ -222,7 +222,7 @@ export const MASTER_COURSES: MasterCourseData[] = [
       },
       {
         q: 'What is the location of the offline training institute?',
-        a: 'Our physical training center is located at 3rd Floor, Vasal Mall, Opposite Hotel President, Police Line, Jalandhar, Punjab 144001. We also offer live interactive online batches with full cloud lab access for students across India.',
+        a: 'Our physical training center is located at Punjab , India . We also offer live interactive online batches with full cloud lab access for students across India.',
       },
       {
         q: 'Does this course prepare me for CEH, CompTIA Security+, and OSCP certifications?',

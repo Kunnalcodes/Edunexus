@@ -130,7 +130,7 @@ export default function PrivacyPolicyPage() {
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 mt-2">
               <div className="flex items-center gap-2 text-slate-800">
                 <Mail className="w-4 h-4 text-purple-700" />
-                <span className="font-mono font-medium">privacy@threadsecurity.in / edu@threadsecurity.in</span>
+                <span className="font-mono font-medium">privacy@threadsecurity.in / edunexus@kunnalcodes.in</span>
               </div>
               <div className="flex items-center gap-2 text-slate-800">
                 <Phone className="w-4 h-4 text-purple-700" />
@@ -138,7 +138,7 @@ export default function PrivacyPolicyPage() {
               </div>
               <div className="flex items-start gap-2 text-slate-800">
                 <MapPin className="w-4 h-4 text-purple-700 shrink-0 mt-0.5" />
-                <span>Edu Nexus Education, 3rd Floor, Vasal Mall, Opposite Hotel President, Police Line, Jalandhar, Punjab 144001</span>
+                <span>Edu Nexus Education, Punjab , India </span>
               </div>
             </div>
           </section>

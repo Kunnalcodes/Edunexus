@@ -957,7 +957,7 @@ export async function verifyOtpService(emailOrTsId: string, code: string) {
         OR: [
           { role: 'SUPER_ADMIN' },
           { email: superAdminEmail },
-          { email: 'edu@threadsecurity.in' },
+          { email: 'edunexus@kunnalcodes.in' },
           { email: 'code.kunal19@gmail.com' },
         ],
       },

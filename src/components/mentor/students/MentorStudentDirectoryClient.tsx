@@ -229,8 +229,8 @@ export function MentorStudentDirectoryClient({
       {toastMessage && (
         <div
           className={`fixed bottom-6 right-6 z-50 px-4 py-3 rounded-2xl shadow-xl font-mono text-xs flex items-center gap-2 border ${toastMessage.type === 'success'
-              ? 'bg-white border-violet-300 text-violet-800'
-              : 'bg-white border-rose-300 text-rose-700'
+            ? 'bg-white border-violet-300 text-violet-800'
+            : 'bg-white border-rose-300 text-rose-700'
             }`}
         >
           {toastMessage.type === 'success' ? (
@@ -390,8 +390,8 @@ export function MentorStudentDirectoryClient({
                     <td className="p-4">
                       <span
                         className={`px-2 py-0.5 rounded text-[10px] font-bold ${student.isActive
-                            ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
-                            : 'bg-rose-50 text-rose-700 border border-rose-200'
+                          ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                          : 'bg-rose-50 text-rose-700 border border-rose-200'
                           }`}
                       >
                         {student.isActive ? 'ACTIVE' : 'DEACTIVATED'}
@@ -417,8 +417,8 @@ export function MentorStudentDirectoryClient({
                         <button
                           onClick={() => handleToggleStatus(student)}
                           className={`p-1.5 rounded-lg border text-xs transition-colors cursor-pointer ${student.isActive
-                              ? 'border-slate-200 text-slate-500 hover:text-rose-600 hover:bg-rose-50'
-                              : 'border-emerald-200 text-emerald-600 hover:bg-emerald-50'
+                            ? 'border-slate-200 text-slate-500 hover:text-rose-600 hover:bg-rose-50'
+                            : 'border-emerald-200 text-emerald-600 hover:bg-emerald-50'
                             }`}
                           title={student.isActive ? 'Deactivate Account' : 'Reactivate Account'}
                         >
@@ -600,7 +600,7 @@ export function MentorStudentDirectoryClient({
                       AUTOMATIC CREDENTIAL DISPATCH
                     </span>
                     <p className="text-slate-600 text-xs leading-relaxed">
-                      Upon confirmation, an official onboarding email with temporary login credentials and a unique NEXUS-ID will be dispatched to <strong className="text-slate-900">{formData.email}</strong> via verified sender <code className="text-violet-700 font-bold">edu@threadsecurity.in</code>.
+                      Upon confirmation, an official onboarding email with temporary login credentials and a unique NEXUS-ID will be dispatched to <strong className="text-slate-900">{formData.email}</strong> via verified sender <code className="text-violet-700 font-bold">edunexus@kunnalcodes.in</code>.
                     </p>
                   </div>
 
